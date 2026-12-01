@@ -3,6 +3,7 @@ import { getCctNumeroRegex } from "./raf-config";
 /**
  * Mapeo escuela → zona. Poblar cuando se conozca la asignación.
  */
+/** Pendiente: el acomodo de zonas de generales llega en un archivo aparte. */
 const ESCUELA_A_ZONA: Record<number, number> = {};
 
 /** Extrae el número de escuela del CCT */
