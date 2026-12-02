@@ -3,8 +3,31 @@ import { getCctNumeroRegex } from "./raf-config";
 /**
  * Mapeo escuela → zona. Poblar cuando se conozca la asignación.
  */
-/** Pendiente: el acomodo de zonas de generales llega en un archivo aparte. */
-const ESCUELA_A_ZONA: Record<number, number> = {};
+const ESCUELA_A_ZONA: Record<number, number> = {
+  4: 7003,
+  5: 7003,
+  10: 7003,
+  35: 7003,
+  7: 7004,
+  17: 7004,
+  25: 7004,
+  32: 7004,
+  2: 7005,
+  22: 7005,
+  31: 7005,
+  45: 7005,
+  33: 7005,
+  28: 7009,
+  37: 7009,
+  43: 7009,
+  3: 7010,
+  12: 7010,
+  21: 7010,
+  40: 7010,
+  29: 7011,
+  34: 7011,
+  14: 7011,
+};
 
 /** Extrae el número de escuela del CCT */
 export function getNumeroEscuela(cct: string): number | null {
